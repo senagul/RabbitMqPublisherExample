@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34525.116
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RabbitMQ.Publisher", "RabbitMQ.Publisher\RabbitMQ.Publisher.csproj", "{7B4FDDDE-EDD0-4FBA-B780-57630E8FE3A9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7B4FDDDE-EDD0-4FBA-B780-57630E8FE3A9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7B4FDDDE-EDD0-4FBA-B780-57630E8FE3A9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7B4FDDDE-EDD0-4FBA-B780-57630E8FE3A9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7B4FDDDE-EDD0-4FBA-B780-57630E8FE3A9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {07CC4FE1-1285-420A-94F2-BA322B25D492}
+	EndGlobalSection
+EndGlobal
